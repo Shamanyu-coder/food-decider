@@ -1,0 +1,22 @@
+{
+  "name": "food-decider",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.93.0",
+    "@react-three/fiber": "^8.15.12",
+    "@react-three/postprocessing": "^3.0.4",
+    "framer-motion": "^10.16.16",
+    "lucide-react": "^0.306.0",
+    "next": "14.2.5",
+    "react": "^18",
+    "react-dom": "^18",
+    "three": "^0.160.0"
+  }
+}
